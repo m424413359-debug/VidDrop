@@ -41,7 +41,7 @@ from yt_dlp.utils import DownloadCancelled, DownloadError
 # ─────────────────────────── إعدادات عامة ───────────────────────────
 
 APP_NAME = "VidDrop"
-APP_VERSION = "1.3.1"
+APP_VERSION = "1.3.2"
 GITHUB_REPO = "m424413359-debug/VidDrop"
 UPDATE_API = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"
 RELEASES_PAGE = f"https://github.com/{GITHUB_REPO}/releases/latest"
